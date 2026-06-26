@@ -1,0 +1,28 @@
+{
+  "name": "oficina-pro-saas",
+  "version": "1.0.0",
+  "description": "SaaS multi-oficina para ordens de servico, ponto e PDF.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "set NODE_ENV=test&& node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.5",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pdfkit": "^0.16.0",
+    "sql.js": "^1.13.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.1"
+  }
+}
